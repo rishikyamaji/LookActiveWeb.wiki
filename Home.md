@@ -9,18 +9,18 @@ MartialArts,
 Swimming,
 Bowling,
 Sports-Indoor,
-Sports-Outdoor
+Sports-Outdoor.
 ##users
 Enthusiast,
 Client,
 Advertisers,
 Employee,
-Admin
+Admin.
 
 ##USER STORIES 
 1.Enthusiast would like to **find the nearby activity** places based on interested activity.
 
-2.Enthusiast would like to **register** with website.
+2.Enthusiast would like to **register** with the website.
 (a)login with facebook (or) google (or) twitter.
 (b) change password.
 
