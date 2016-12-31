@@ -38,6 +38,6 @@ Admin
 
 9.The Employee would like to **provide zone and activity details**.
 
-9.Admin would like to **get Analytics.**
+10.Admin would like to **get Analytics.**
 
-10.Admin would like to **create** Employee area and **set** Employee role.
+11.Admin would like to **create** Employee area and **set** Employee role.
