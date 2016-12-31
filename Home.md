@@ -11,10 +11,10 @@ Bowling,
 Sports-Indoor,
 Sports-Outdoor.
 ##users
-Enthusiast,
-Client,
-Advertisers,
-Employee,
+* Enthusiast > A person comes into the website to search for an activity around his Zone.
+* Client     > A client may be an organization or a person who maintaining the activities mentioned above.
+*Advertisers >This are the persons who are looking for a medium to advertise their products or Institutional details.
+*Employee    >Emlopyees are the person employed by the 
 Admin.
 
 ##USER STORIES 
